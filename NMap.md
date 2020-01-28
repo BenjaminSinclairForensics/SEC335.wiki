@@ -29,6 +29,8 @@ Scan a range
 
 -p-: scan all ports  
 
+-sV: detect version of service running on each port (--version-intensity 0-9 for slower, but more correct)  
+
 -O: detect OS (--max-os-tries 1 to go faster)
 
 
