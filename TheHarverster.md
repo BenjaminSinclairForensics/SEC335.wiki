@@ -13,3 +13,4 @@ Searches Google for the first 50 results of data about domain.com
 
 -l: limit the number of results to work with(bing goes from 50 to 50 results, google 100 to 100, and pgp doesn't use this option)
   
+### Tips
