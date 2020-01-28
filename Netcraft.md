@@ -4,3 +4,20 @@ A web-based service (not a CLT) that generates a report on a site, containing si
 
 ### URL
 [https://sitereport.netcraft.com/](https://sitereport.netcraft.com/)
+
+
+
+### Overview
+
+
+### Examples
+``  
+
+### Important Flags
+
+  
+### Tips
+
+  
+### Screenshots
+![]()
