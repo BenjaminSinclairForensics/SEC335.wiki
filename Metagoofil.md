@@ -8,3 +8,4 @@ Downloads any specified files from a site using Google
 -n: limit of files to download
 -o: working directory (location to save downloaded files)
 -f: output file
+![image](https://user-images.githubusercontent.com/60407690/73306592-881d5d80-41ea-11ea-96b5-1e95d46ff7f2.png)
