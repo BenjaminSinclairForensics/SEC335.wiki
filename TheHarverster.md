@@ -17,3 +17,4 @@ Searches Google for the first 50 results of data about domain.com
   
   
 ### Screenshots
+![](https://user-images.githubusercontent.com/60407690/73305900-1abcfd00-41e9-11ea-904c-4055dc982fcd.png)
