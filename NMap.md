@@ -1,20 +1,20 @@
-NMap
-Discorvers open ports, live machines, etc.
-(nmap -sT 192.168.4.243)
-https://www.stationx.net/nmap-cheat-sheet/
-
-
 ### Overview
-
+Discovers open ports, live machines, etc.
 
 ### Examples
-``  
+`nmap -sT 192.168.4.243`  
+
 
 ### Important Flags
 
   
 ### Tips
-
+[https://www.stationx.net/nmap-cheat-sheet/](https://www.stationx.net/nmap-cheat-sheet/) is a great resource!
   
 ### Screenshots
-![]()
+![image](https://user-images.githubusercontent.com/60407690/73307893-201c4680-41ed-11ea-89d5-d7f733da909d.png)
+![image](https://user-images.githubusercontent.com/60407690/73307929-29a5ae80-41ed-11ea-9cfa-93a0c1a7a953.png)
+![image](https://user-images.githubusercontent.com/60407690/73307938-30342600-41ed-11ea-8909-a0004b798b29.png)
+![image](https://user-images.githubusercontent.com/60407690/73307948-36c29d80-41ed-11ea-993e-d63f049d88db.png)
+![image](https://user-images.githubusercontent.com/60407690/73307980-4346f600-41ed-11ea-9cde-43daf794da83.png)
+![image](https://user-images.githubusercontent.com/60407690/73307993-4b069a80-41ed-11ea-89d8-21ff2b886770.png)
