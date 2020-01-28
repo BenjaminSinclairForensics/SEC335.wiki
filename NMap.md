@@ -2,10 +2,35 @@
 Discovers open ports, live machines, etc.
 
 ### Examples
-`nmap -sT 192.168.4.243`  
+`nmap 192.168.1.1`  
+Scan a single IP  
+
+`nmap 192.168.1.1 192.168.2.1`  
+Scan specific IPs
+
+`nmap 192.168.1.1-254`  
+Scan a range  
 
 
 ### Important Flags
+-iL: Scan targets from a file  
+
+-t#: speed of scan #1-5  
+
+-sn: don't scan ports, only hosts  
+
+-Pn: don't scan hosts, only ports   
+
+-sL: don't scan, only list targets  
+
+-F: only scan top 100 ports (faster)  
+
+-p: scan for specific port or range  
+
+-p-: scan all ports  
+
+-O: detect OS (--max-os-tries 1 to go faster)
+
 
   
 ### Tips
