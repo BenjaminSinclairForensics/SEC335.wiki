@@ -42,7 +42,10 @@ Scan a range
   
 ### Scripting
 [https://nmap.org/book/nse-usage.html](https://nmap.org/book/nse-usage.html)  
-[https://nmap.org/book/nse.html](https://nmap.org/book/nse.html)
+[https://nmap.org/book/nse.html](https://nmap.org/book/nse.html)  
+
+The -sC command is a good starting place in vulnerability scanning:
+![image](https://user-images.githubusercontent.com/60407690/73371446-b56a1a00-4283-11ea-99d4-0a41ea0dfeea.png)
   
 ### Screenshots
 ![image](https://user-images.githubusercontent.com/60407690/73307893-201c4680-41ed-11ea-89d5-d7f733da909d.png)
