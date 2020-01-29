@@ -48,7 +48,7 @@ The vuln script seems to not work
 The -sC command is a good starting place in vulnerability scanning:
 ![image](https://user-images.githubusercontent.com/60407690/73371446-b56a1a00-4283-11ea-99d4-0a41ea0dfeea.png)  
 
-The default, broadcast, discovery, vuln, auth scripts are good for vulnerability scanning
+The default, exploit, brute, vuln, auth scripts are good for vulnerability scanning
   
 ### Screenshots
 ![image](https://user-images.githubusercontent.com/60407690/73307893-201c4680-41ed-11ea-89d5-d7f733da909d.png)
