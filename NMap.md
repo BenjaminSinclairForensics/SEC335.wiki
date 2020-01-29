@@ -38,7 +38,8 @@ Scan a range
 
   
 ### Tips
-[https://www.stationx.net/nmap-cheat-sheet/](https://www.stationx.net/nmap-cheat-sheet/) is a great resource!
+[https://www.stationx.net/nmap-cheat-sheet/](https://www.stationx.net/nmap-cheat-sheet/) is a great resource!  
+The vuln script seems to not work
   
 ### Scripting
 [https://nmap.org/book/nse-usage.html](https://nmap.org/book/nse-usage.html)  
