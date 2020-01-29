@@ -38,6 +38,9 @@ Scan a range
 ### Tips
 [https://www.stationx.net/nmap-cheat-sheet/](https://www.stationx.net/nmap-cheat-sheet/) is a great resource!
   
+### Scripting
+[https://nmap.org/book/nse.html](https://nmap.org/book/nse.html)
+  
 ### Screenshots
 ![image](https://user-images.githubusercontent.com/60407690/73307893-201c4680-41ed-11ea-89d5-d7f733da909d.png)
 ![image](https://user-images.githubusercontent.com/60407690/73307929-29a5ae80-41ed-11ea-9cfa-93a0c1a7a953.png)
