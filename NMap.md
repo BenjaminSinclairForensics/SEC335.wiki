@@ -31,7 +31,9 @@ Scan a range
 
 -sV: detect version of service running on each port (--version-intensity 0-9 for slower, but more correct)  
 
--O: detect OS (--max-os-tries 1 to go faster)
+-O: detect OS (--max-os-tries 1 to go faster)  
+
+-sC: run script (--script <script>)
 
 
   
