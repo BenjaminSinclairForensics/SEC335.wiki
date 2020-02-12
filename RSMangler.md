@@ -36,7 +36,7 @@ mangles words in infile.exe with a max length of 12 and min length of 5 and outp
   
 ### Tips
 SWITCHES TURN THAT OPTION OFF, not on as usual.  
-Might have to use cat | >
+Might have to use ">" to output
   
 ### Screenshots
 ![]()
