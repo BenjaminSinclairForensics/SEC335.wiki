@@ -35,7 +35,7 @@ mangles words in infile.exe with a max length of 12 and min length of 5 and outp
 --space: add spaces between words  
   
 ### Tips
-SWITCHES TURN THAT OPTION OFF, not on as usual.
+SWITCHES TURN THAT OPTION OFF, not on as usual.  
 Might have to use cat | >
   
 ### Screenshots
