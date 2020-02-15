@@ -3,7 +3,14 @@
 A framework to find and exploit vulnerabilities on a system.
 
 ### Examples
-``  
+`db_nmap`  
+nmap scan that adds output to the database.  
+`workspace -a new`  
+Adds a workspace named "new"  
+`services`  
+Displays services found on hosts  
+`hosts`  
+Lists hosts  
 
 ### Important Flags
 
@@ -13,7 +20,6 @@ Initialize the framework and console via:
 `sudo service postgresql start`  
 `sudo msfdb init`  
 `msfconsole`  
-
   
 ### Screenshots
 ![]()
