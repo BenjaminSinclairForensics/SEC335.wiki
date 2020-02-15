@@ -11,6 +11,8 @@ Adds a workspace named "new"
 Displays services found on hosts  
 `hosts`  
 Lists hosts  
+  
+
 
 ### Important Flags
 
@@ -20,6 +22,8 @@ Initialize the framework and console via:
 `sudo service postgresql start`  
 `sudo msfdb init`  
 `msfconsole`  
+  
+Use the `-sV` flag for nmap scans  
   
 ### Screenshots
 ![]()
