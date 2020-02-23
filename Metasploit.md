@@ -13,8 +13,10 @@ Displays services found on hosts
 Lists hosts  
 `search mysql type:auxiliary`  
 Shows auxiliary modules concerning mySQL  
-`hosts`  
-Lists hosts  
+`info`  
+Shows info about the module  
+`set rhosts`  
+Sets the target IP of a module
   
 
 
