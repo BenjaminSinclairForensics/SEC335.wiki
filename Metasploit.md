@@ -18,7 +18,9 @@ Shows info about the module
 `set rhosts`  
 Sets the target IP of a module  
 `search cve:3880`  
-Search for a specific Common Vulnerabilities and Exposures number
+Search for a specific Common Vulnerabilities and Exposures number  
+`set payload`  
+Shows payloads that can be set  
   
 
 
