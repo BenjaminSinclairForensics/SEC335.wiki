@@ -11,6 +11,10 @@ Adds a workspace named "new"
 Displays services found on hosts  
 `hosts`  
 Lists hosts  
+`search mysql type:auxiliary`  
+Shows auxiliary modules concerning mySQL  
+`hosts`  
+Lists hosts  
   
 
 
