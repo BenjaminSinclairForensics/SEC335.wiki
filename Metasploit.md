@@ -17,7 +17,7 @@ Shows auxiliary modules concerning mySQL
 Shows info about the module  
 `set rhosts`  
 Sets the target IP of a module  
-`search cve:2019-3880`  
+`search cve:3880`  
 Search for a specific Common Vulnerabilities and Exposures number
   
 
