@@ -9,11 +9,8 @@ Creates a variable that acts as a function, consisting of a dummy command, with 
 Sets varName as a global variable.  
   
 
-### Important Flags
-
-  
 ### Tips
-`echo SHLVL`  
+`echo $SHLVL`  
 Prints the level of shells that you are currently in.  
   
 ### Screenshots
