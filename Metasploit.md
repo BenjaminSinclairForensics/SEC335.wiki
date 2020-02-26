@@ -36,6 +36,7 @@ Initialize the framework and console via:
 Use the `-sV` flag for nmap scans  
   
 [https://www.cvedetails.com/](https://www.cvedetails.com/) contains a bunch of info about exploits, which can be filtered for Metasploit modules  
+[https://www.rapid7.com/db/?type=metasploit](https://www.rapid7.com/db/?type=metasploit) Database of metasploit modules.
   
 ### Screenshots
 ![]()
