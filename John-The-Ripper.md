@@ -9,7 +9,7 @@ Password cracker that can "un-hash" passwords
 
   
 ### Tips
-
+`https://www.openwall.com/john/doc/EXAMPLES.shtml`  
   
 ### Screenshots
 ![]()
