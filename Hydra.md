@@ -3,7 +3,7 @@
 Login cracker, super robust.
 
 ### Examples
-`hydra -l agoldstein -P amangle.txt http://192.168.4.246:80/index.php`  
+`hydra -l agoldstein -P amangle.txt http-get://192.168.4.246:80/index.php`  
 Logs in to the user agoldstein on http://192.168.4.246:80/index.php and attempts all passwords in amangle.txt  
 `hydra -l agoldstein -P amangle.txt -t 4 ssh://192.168.1.123`  
 Same as above, but limits to 4 connections at once, and logs in via ssh
